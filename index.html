@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="EchoStep: The Chamber of Balance. An accessible 3D puzzle game about algebra: restore equilibrium to an ancient instrument, hear exactly what changed between steps, and play every trial by ear." />
+    <meta name="theme-color" content="#0E1117" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>EchoStep · The Chamber of Balance</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('echostep:v1:settings') || '{}');
+        if (s.contrast === 'high') document.documentElement.dataset.contrast = 'high';
+        if (s.textScale) document.documentElement.style.setProperty('--text-scale', s.textScale);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="world" class="world" aria-hidden="true"></div>
+    <div class="world-fallback" aria-hidden="true"></div>
+    <main id="main" tabindex="-1"></main>
+    <div id="captions" class="captions" aria-hidden="true"></div>
+    <div id="toasts" class="toasts"></div>
+    <div id="live-polite" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    <div id="live-assertive" class="sr-only" aria-live="assertive" aria-atomic="true"></div>
+    <noscript><p class="noscript">EchoStep needs JavaScript to run its math engine and audio.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

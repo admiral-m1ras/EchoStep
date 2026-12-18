@@ -1,0 +1,26 @@
+{
+  "name": "echostep",
+  "private": true,
+  "version": "1.0.0",
+  "description": "EchoStep - Hear the Math. An audio-first, keyboard-first algebra learning instrument.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "katex": "^0.19.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

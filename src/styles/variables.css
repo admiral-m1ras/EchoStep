@@ -1,0 +1,95 @@
+/* Design tokens — The Chamber of Balance.
+   Text sits on dark glass over the 3D world; contrast ratios are measured
+   against the darkest glass value (#0B0F15 at ≥ 72 % opacity). */
+:root,
+[data-theme='dark'] {
+  --text-scale: 1;
+
+  --font-head: 'Space Grotesk', 'DM Sans', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  --bg: #0B0F15;
+  --bg-grid: transparent;
+  --glass: rgba(9, 13, 19, 0.66);
+  --glass-strong: rgba(9, 13, 19, 0.84);
+  --surface: rgba(16, 21, 29, 0.78);
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --surface-ink: rgba(5, 8, 12, 0.9);
+  --line: rgba(242, 237, 226, 0.13);
+  --line-strong: rgba(242, 237, 226, 0.55);
+  --text: #F2EDE2;          /* ivory, 15:1 */
+  --text-2: #BDB7AA;        /* 9:1 */
+  --text-3: #9A958A;        /* 6:1 */
+  --text-on-ink: #F2EDE2;
+
+  --accent: #5FF2E2;        /* turquoise energy */
+  --accent-strong: #8FFBEF;
+  --accent-ink: #03201C;
+  --gold: #D9B15E;
+  --gold-soft: rgba(217, 177, 94, 0.16);
+  --green: #7FF0C4;
+  --green-soft: rgba(127, 240, 196, 0.12);
+  --violet: #B9ACFF;
+  --violet-soft: rgba(185, 172, 255, 0.12);
+  --error: #FFA28C;
+  --error-soft: rgba(255, 140, 110, 0.14);
+  --warn: #F2C46B;
+  --warn-soft: rgba(242, 196, 107, 0.14);
+
+  --focus: #8FFBEF;
+  --focus-ring: 0 0 0 2px rgba(5, 8, 12, 0.9), 0 0 0 4.5px var(--focus);
+
+  --logo-bg: transparent;
+  --logo-fg: #5FF2E2;
+
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 18px;
+
+  --shadow-1: 0 10px 30px -18px rgba(0, 0, 0, 0.8);
+  --shadow-2: 0 24px 60px -24px rgba(0, 0, 0, 0.85);
+  --key-shadow: none;
+  --blur: blur(14px) saturate(1.15);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur: 220ms;
+
+  --page-max: 1240px;
+  --gutter: clamp(16px, 3vw, 40px);
+  --topbar-h: 72px;
+
+  color-scheme: dark;
+}
+
+/* High contrast: solid black panels, white text, yellow focus. */
+[data-contrast='high'] {
+  --glass: #000000;
+  --glass-strong: #000000;
+  --surface: #000000;
+  --surface-2: #000000;
+  --surface-ink: #000000;
+  --line: #FFFFFF;
+  --line-strong: #FFFFFF;
+  --text: #FFFFFF;
+  --text-2: #FFFFFF;
+  --text-3: #F0F0F0;
+  --accent: #7FFFF2;
+  --accent-strong: #FFFFFF;
+  --accent-ink: #000000;
+  --gold: #FFE066;
+  --green: #7CFFB0;
+  --violet: #D3C9FF;
+  --error: #FFB3A3;
+  --warn: #FFE066;
+  --green-soft: #000000;
+  --violet-soft: #000000;
+  --error-soft: #000000;
+  --warn-soft: #000000;
+  --gold-soft: #000000;
+  --focus: #FFE600;
+  --focus-ring: 0 0 0 3px #000000, 0 0 0 6px #FFE600;
+  --blur: none;
+}

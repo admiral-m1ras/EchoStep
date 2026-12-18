@@ -1,0 +1,99 @@
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes term-in {
+  0% { background-color: var(--accent); transform: translateY(-0.12em); }
+  100% { transform: none; }
+}
+
+@keyframes underline-in {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(30px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes toast-out {
+  to { opacity: 0; transform: translateX(30px); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes eq-pulse {
+  0% { transform: scale(0.985); opacity: 0.7; }
+  100% { transform: none; opacity: 1; }
+}
+
+.lab__eq.is-pulse .eq {
+  animation: eq-pulse 360ms var(--ease-out);
+}
+
+.codex__body > * {
+  animation: rise-in 520ms var(--ease-out);
+}
+
+.codex {
+  animation: fade-in 500ms var(--ease-out);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes draw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes wave-breathe {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.72); }
+}
+
+@keyframes letter-in {
+  to { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes eq-shift {
+  0% { opacity: 0.35; transform: translateY(-8px); filter: blur(4px); }
+  100% { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes term-glow {
+  0% { text-shadow: 0 0 40px rgba(143, 251, 239, 1); }
+  100% { text-shadow: 0 0 18px rgba(95, 242, 226, 0.8); }
+}
+
+@keyframes drawer-in {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes finale-in {
+  from { opacity: 0; transform: translate(-50%, 24px); filter: blur(6px); }
+  to { opacity: 1; transform: translate(-50%, 0); filter: none; }
+}
+
+/* Reduced motion: from the OS or the in-app setting. All information is
+   still present; only movement is removed. */
+[data-motion='reduce'] *,
+[data-motion='reduce'] *::before,
+[data-motion='reduce'] *::after {
+  animation-duration: 1ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important;
+  scroll-behavior: auto !important;
+}

@@ -5,6 +5,7 @@ EchoStep is an accessible 3D puzzle game about algebra, running in the browser. 
 Built for **Ryze Hacks 2026** — track: *Accessible Education*.
 
 **Demo video (2:46):** https://youtu.be/hvNIw17WeVc
+**Play:** https://echostep-49ln.vercel.app · **Code:** https://github.com/admiral-m1ras/EchoStep
 
 ---
 

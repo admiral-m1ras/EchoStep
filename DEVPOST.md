@@ -3,6 +3,7 @@
 *Algebra you can hear: an accessible 3D puzzle game where the change between two steps is the thing you listen to.*
 
 **Demo video:** https://youtu.be/hvNIw17WeVc
+**Play:** https://echostep-49ln.vercel.app · **Code:** https://github.com/admiral-m1ras/EchoStep
 
 ## Inspiration
 
